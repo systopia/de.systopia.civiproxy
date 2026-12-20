@@ -47,7 +47,7 @@ class CRM_Civiproxy_Mailer {
       CRM_Civiproxy_Mailer::mendURLs($header);
     }
     CRM_Civiproxy_Mailer::mendURLs($body);
-    $this->mailer->send($recipients, $headers, $body);
+    return $this->mailer->send($recipients, $headers, $body);
   }
 
   /**
